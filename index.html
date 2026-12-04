@@ -6,6 +6,15 @@
 <title>Elias Silva | Dados</title>
 <meta name="description" content="Elias Silva: engenharia e ciência de dados para o mercado financeiro. Pipelines, modelos de crédito, fraude e risco de mercado.">
 <meta name="theme-color" content="#0b191c">
+<!-- Miniatura que aparece ao compartilhar o link (LinkedIn, WhatsApp etc.). O arquivo preview.png fica na mesma pasta do index.html. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eliasasilva.github.io/">
+<meta property="og:title" content="Elias Silva | Engenharia e Ciência de Dados">
+<meta property="og:description" content="Pipelines, modelos de crédito, fraude e risco de mercado. Projetos de ponta a ponta com código no GitHub.">
+<meta property="og:image" content="https://eliasasilva.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -138,15 +147,15 @@ h1 b{font-weight:800;display:block}
       <div class="cta">
         <a class="btn main" href="#projetos" data-i18n="cta">Ver projetos</a>
         <a class="btn" href="https://github.com/EliasASilva" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/elias-silva-b45428116/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/eliasasilva/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn</a>
       </div>
     </div>
   </div>
 
   <!-- O desenho do pipeline é feito pelo script no fim da página (função desenharPipeline) -->
-  <figure class="pipe" aria-label="Diagrama: fontes de dados passam pelas camadas bronze, prata e ouro e chegam a modelos, API e painéis">
+  <figure class="pipe" aria-label="Diagrama: fontes de dados passam por ingestão, tratamento e modelagem e chegam a modelos, API e painéis">
     <div class="fig"><svg id="pipeline"></svg></div>
-    <figcaption><span data-i18n="cap1"><b>Arquitetura medalhão</b>, a base dos meus projetos: o dado entra bruto, é validado e vira variável de modelo e indicador.</span><span data-i18n="cap2">Orquestração: GitHub Actions</span></figcaption>
+    <figcaption><span data-i18n="cap1"><b>Do dado bruto à decisão:</b> ingestão, limpeza e validação, modelagem e entrega em API e painéis.</span><span data-i18n="cap2">Orquestração: GitHub Actions</span></figcaption>
   </figure>
 </div>
 
@@ -231,7 +240,7 @@ h1 b{font-weight:800;display:block}
       <p class="dom"><i></i><span data-i18n="c3d">Risco de mercado</span></p>
       <h3 data-i18n="c3t">Risco de Mercado B3</h3>
       <p data-i18n="c3p">Quanto uma carteira de 10 ações pode perder amanhã? VaR e CVaR por três métodos, testes de estresse com crises brasileiras e atualização automática todo dia útil.</p>
-      <p class="flow" data-i18n="c3f">B3 + API do Banco Central → <em>DuckDB medalhão</em> → VaR/CVaR → teste de Kupiec → GitHub Actions → Power BI</p>
+      <p class="flow" data-i18n="c3f">B3 + API do Banco Central → DuckDB + SQL → <em>VaR/CVaR por 3 métodos</em> → backtest de Kupiec → GitHub Actions → Power BI</p>
       <div class="result"><strong data-i18n="c3n">27 × 27,1</strong><span data-i18n="c3r">exceções observadas contra esperadas em 11 anos (Monte Carlo t-Student)</span></div>
       <div class="foot">
         <div class="tags"><span>Python</span><span>DuckDB</span><span>SQL</span><span>GitHub Actions</span><span>Power BI</span></div>
@@ -353,7 +362,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin
     <h2 data-i18n="ct">vamos falar<br><b>de dados?</b></h2>
     <p class="lede" data-i18n="cl">Aberto a oportunidades em engenharia de dados, ciência de dados e analytics, principalmente no mercado financeiro.</p>
     <div class="rows">
-      <a href="https://www.linkedin.com/in/elias-silva-b45428116/" target="_blank" rel="noopener">LinkedIn<small>/in/elias-silva-b45428116</small></a>
+      <a href="https://www.linkedin.com/in/eliasasilva/" target="_blank" rel="noopener">LinkedIn<small>/in/eliasasilva</small></a>
       <a href="https://github.com/EliasASilva" target="_blank" rel="noopener">GitHub<small>/EliasASilva</small></a>
       <!-- Quando criar o e-mail profissional, apague esta linha de comentário e use:
       <a href="mailto:seu.email@gmail.com">E-mail<small>seu.email@gmail.com</small></a> -->
@@ -373,7 +382,7 @@ en:{
   sm1:'projects', sm2:'stack', sm3:'career', sm4:'contact',
   role:'<strong>Data engineering and data science for financial markets.</strong> <span>I build data pipelines, models and architectures that take raw data all the way to credit, fraud and risk decisions.</span>',
   cta:'See projects',
-  cap1:'<b>Medallion architecture</b>, the foundation of my projects: data arrives raw, is validated and becomes model features and metrics.',
+  cap1:'<b>From raw data to decision:</b> ingestion, cleaning and validation, modelling and delivery through APIs and dashboards.',
   cap2:'Orchestration: GitHub Actions',
   f1n:'6.3m', f1:'transactions in the fraud detection pipeline', f2n:'11 years', f2:'of daily backtesting for the market risk model',
   f3:'complete projects, from raw data to dashboard', f4n:'5+ years', f4:'working with real financial billing data',
@@ -386,7 +395,7 @@ en:{
   c2f:'6.3m transactions → <em>bronze · silver · gold</em> in DuckDB + SQL → XGBoost × Isolation Forest → MLflow + drift (PSI)',
   c2n:'100% × 1.1%', c2r:'of fraud value prevented: the model versus the existing rule',
   c3d:'Market risk', c3t:'B3 Market Risk', c3p:'How much could a 10-stock portfolio lose tomorrow? VaR and CVaR with three methods, stress tests based on Brazilian crises and automatic updates every business day.',
-  c3f:'B3 + Central Bank API → <em>DuckDB medallion</em> → VaR/CVaR → Kupiec test → GitHub Actions → Power BI',
+  c3f:'B3 + Central Bank API → DuckDB + SQL → <em>VaR/CVaR with 3 methods</em> → Kupiec backtest → GitHub Actions → Power BI',
   c3n:'27 × 27.1', c3r:'observed versus expected exceptions over 11 years (Student’s t Monte Carlo)',
   c4d:'Real-world case · billing', c4t:'Invoice Cancellations', c4p:'Automation of a monthly analysis I used to do by hand at SBT: the pipeline cleans the system extract and classifies the reason for each cancellation. Anonymised version.',
   c4f:'monthly extract → cleaning and consolidation → <em>rules + text classifier</em> → tax impact → Power BI',
@@ -410,7 +419,7 @@ es:{
   sm1:'proyectos', sm2:'stack', sm3:'trayectoria', sm4:'contacto',
   role:'<strong>Ingeniería y ciencia de datos para el mercado financiero.</strong> <span>Construyo pipelines, modelos y arquitecturas de datos que llevan el dato bruto hasta la decisión de crédito, fraude y riesgo.</span>',
   cta:'Ver proyectos',
-  cap1:'<b>Arquitectura medallón</b>, la base de mis proyectos: el dato entra en bruto, se valida y se convierte en variables de modelo e indicadores.',
+  cap1:'<b>Del dato bruto a la decisión:</b> ingesta, limpieza y validación, modelado y entrega en API y paneles.',
   cap2:'Orquestación: GitHub Actions',
   f1n:'6,3 M', f1:'transacciones en el pipeline de detección de fraude', f2n:'11 años', f2:'de backtest diario del modelo de riesgo de mercado',
   f3:'proyectos completos, del dato bruto al panel', f4n:'5+ años', f4:'con datos financieros reales de facturación',
@@ -423,7 +432,7 @@ es:{
   c2f:'6,3 M transacciones → <em>bronce · plata · oro</em> en DuckDB + SQL → XGBoost × Isolation Forest → MLflow + drift (PSI)',
   c2n:'100% × 1,1%', c2r:'del valor defraudado evitado: el modelo frente a la regla actual',
   c3d:'Riesgo de mercado', c3t:'Riesgo de Mercado B3', c3p:'¿Cuánto puede perder mañana una cartera de 10 acciones? VaR y CVaR con tres métodos, pruebas de estrés con crisis brasileñas y actualización automática cada día hábil.',
-  c3f:'B3 + API del Banco Central → <em>DuckDB medallón</em> → VaR/CVaR → test de Kupiec → GitHub Actions → Power BI',
+  c3f:'B3 + API del Banco Central → DuckDB + SQL → <em>VaR/CVaR con 3 métodos</em> → backtest de Kupiec → GitHub Actions → Power BI',
   c3n:'27 × 27,1', c3r:'excepciones observadas frente a esperadas en 11 años (Monte Carlo t de Student)',
   c4d:'Caso real · facturación', c4t:'Cancelaciones de Facturas', c4p:'Automatización de un análisis mensual que hacía a mano en SBT: el pipeline limpia la extracción del sistema y clasifica el motivo de cada cancelación. Versión anonimizada.',
   c4f:'extracción mensual → limpieza y consolidación → <em>reglas + clasificador de texto</em> → impacto fiscal → Power BI',
@@ -448,8 +457,8 @@ const camadas = [
   {nome:['Ingestão','Ingestion','Ingesta'], sub:['de onde o dado vem','where data comes from','de dónde viene el dato'], cor:'var(--bronze)',
    itens:['Python',['APIs REST (Banco Central)','REST APIs (Central Bank)','APIs REST (Banco Central)'],'yfinance',['Extrações de ERP','ERP extracts','Extracciones de ERP']]},
   {nome:['Armazenamento','Storage','Almacenamiento'], sub:['onde ele mora','where it lives','dónde vive'], cor:'var(--bronze)', itens:['DuckDB','Parquet','SQL Server','Oracle Cloud']},
-  {nome:['Transformação','Transformation','Transformación'], sub:['bronze → prata → ouro','bronze → silver → gold','bronce → plata → oro'], cor:'var(--silver)',
-   itens:[['SQL (window functions)','SQL (window functions)','SQL (window functions)'],'pandas',['Arquitetura medalhão','Medallion architecture','Arquitectura medallón'],['Checagens de qualidade','Data quality checks','Controles de calidad']]},
+  {nome:['Transformação','Transformation','Transformación'], sub:['limpeza e validação','cleaning and validation','limpieza y validación'], cor:'var(--silver)',
+   itens:[['SQL (window functions)','SQL (window functions)','SQL (window functions)'],'pandas',['Modelagem de dados','Data modelling','Modelado de datos'],['Checagens de qualidade','Data quality checks','Controles de calidad']]},
   {nome:['Modelagem','Modelling','Modelado'], sub:['estatística e machine learning','statistics and machine learning','estadística y machine learning'], cor:'var(--gold)', itens:['scikit-learn','XGBoost','LightGBM','SHAP','R']},
   {nome:['MLOps e automação','MLOps and automation','MLOps y automatización'], sub:['para rodar sozinho','so it runs on its own','para que funcione solo'], cor:'var(--gold)', itens:['GitHub Actions','MLflow','Git','FastAPI']},
   {nome:['Consumo','Consumption','Consumo'], sub:['onde vira decisão','where it becomes a decision','donde se convierte en decisión'], cor:'var(--gold)', itens:['Power BI','Streamlit','Altair','Excel / VBA']}
@@ -482,9 +491,9 @@ const svg = document.getElementById('pipeline');
 const ROTULOS = {
   fontes:[['B3 · yfinance','Banco Central · API','Kaggle · CSV','ERP · extração'],['B3 · yfinance','Central Bank · API','Kaggle · CSV','ERP · extract'],['B3 · yfinance','Banco Central · API','Kaggle · CSV','ERP · extracción']],
   saidas:[['Modelos de ML','API de score','Power BI','Streamlit'],['ML models','Scoring API','Power BI','Streamlit'],['Modelos de ML','API de score','Power BI','Streamlit']],
-  metais:[[['bronze','dado bruto'],['prata','limpo e validado'],['ouro','variáveis e métricas']],
-          [['bronze','raw data'],['silver','cleaned and validated'],['gold','features and metrics']],
-          [['bronce','dato bruto'],['plata','limpio y validado'],['oro','variables y métricas']]]
+  metais:[[['ingestão','dado bruto'],['tratamento','limpeza e validação'],['modelagem','variáveis e modelos']],
+          [['ingestion','raw data'],['processing','cleaning and validation'],['modelling','features and models']],
+          [['ingesta','dato bruto'],['tratamiento','limpieza y validación'],['modelado','variables y modelos']]]
 };
 const CORES = ['#d08a5c','#c9d3dc','#e9c46a'];
 const reduzir = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -518,7 +527,7 @@ function desenharPipeline(){
     fontes.forEach((f,i) => s += caixa(0, gap+i*(ch+gap), cw, ch, f));
     saidas.forEach((f,i) => s += caixa(W-cw, gap+i*(ch+gap), cw, ch, f));
     metais.forEach((m,i) => s += caixa(lx(i), ly, lw, lh, m[0], m[1], m[2]));
-    s += `<text x="${lx0}" y="${ly-14}" font-family="Geist Mono,monospace" font-size="12" fill="#93a6ab">DuckDB · Parquet · SQL</text>`;
+    s += `<text x="${lx0}" y="${ly-14}" font-family="Geist Mono,monospace" font-size="12" fill="#93a6ab">Python · SQL · DuckDB</text>`;
   } else {
     /* vertical (celular): fontes em cima, camadas no meio, saídas embaixo */
     const cw = (W-12)/2, ch = 40, lh = 70, lw = W*.78, lx = (W-lw)/2;
