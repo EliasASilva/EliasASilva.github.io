@@ -172,7 +172,7 @@ h1 b{font-weight:800;display:block}
   <div class="facts reveal">
     <div><strong data-i18n="f1n">6,3 mi</strong><span data-i18n="f1">transações no pipeline de detecção de fraude</span></div>
     <div><strong data-i18n="f2n">11 anos</strong><span data-i18n="f2">de backtest diário do modelo de risco de mercado</span></div>
-    <div><strong>4</strong><span data-i18n="f3">projetos completos, do dado bruto ao painel</span></div>
+    <div><strong>5</strong><span data-i18n="f3">projetos completos, do dado bruto ao painel</span></div>
     <div><strong data-i18n="f4n">5+ anos</strong><span data-i18n="f4">com dados financeiros reais de faturamento</span></div>
   </div>
 </div>
@@ -182,6 +182,9 @@ h1 b{font-weight:800;display:block}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(32px,4vw,56px)}
 .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,2.6vw,34px);transition:border-color .4s,transform .5s var(--ease)}
 .card:hover{border-color:rgba(233,196,106,.45);transform:translateY(-3px)}
+.card.wip{background:none;border-style:dashed;justify-content:center}
+.card.wip:hover{transform:none;border-color:var(--line)}
+.card.wip .badge{align-self:flex-start}
 .dom{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
 .dom i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 .card h3{font-weight:600;font-size:clamp(23px,2.2vw,30px);letter-spacing:-.03em;line-height:1.1;margin:12px 0 10px}
@@ -260,13 +263,28 @@ h1 b{font-weight:800;display:block}
         <a class="go" href="https://github.com/EliasASilva/projeto_cancelamentos_anonimo" target="_blank" rel="noopener"><span data-i18n="code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
     </article>
+
+    <!-- PROJETO: Alocação de carteira -->
+    <article class="card reveal" style="--c:var(--silver)">
+      <p class="dom"><i></i><span data-i18n="c5d">Investimentos</span></p>
+      <h3 data-i18n="c5t">Alocação de Carteira</h3>
+      <p data-i18n="c5p">Do questionário de perfil ao relatório do cliente: Markowitz e Black-Litterman com limites por perfil, backtest walk-forward e um relatório em Quarto gerado para cada cliente.</p>
+      <p class="flow" data-i18n="c5f">ETFs da B3 + Tesouro Direto + CDI → suitability → <em>Black-Litterman</em> → backtest → relatório Quarto</p>
+      <div class="result"><strong data-i18n="c5n">13,7% × 12,2%</strong><span data-i18n="c5r">ao ano no backtest do perfil moderado: Black-Litterman contra Markowitz</span></div>
+      <div class="foot">
+        <div class="tags"><span>R</span><span>quadprog</span><span>ggplot2</span><span>Quarto</span></div>
+        <a class="go" href="https://github.com/EliasASilva/portfolio-allocation" target="_blank" rel="noopener"><span data-i18n="code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </article>
+
+    <!-- PRÓXIMO: quando terminar, transforme num cartão igual aos de cima -->
+    <article class="card wip reveal">
+      <span class="badge" data-i18n="wip">em construção</span>
+      <h3 data-i18n="n1t">Perda Esperada de Crédito</h3>
+      <p data-i18n="n1p">PD × LGD × EAD sobre o modelo de crédito, no padrão da Resolução CMN 4.966.</p>
+    </article>
   </div>
 
-  <!-- PRÓXIMOS: quando terminar, transforme num cartão igual aos de cima -->
-  <div class="next">
-    <article class="reveal"><span class="badge" data-i18n="wip">em construção</span><h3 data-i18n="n1t">Perda Esperada de Crédito</h3><p data-i18n="n1p">PD × LGD × EAD sobre o modelo de crédito, no padrão da Resolução CMN 4.966.</p></article>
-    <article class="reveal"><span class="badge" data-i18n="wip">em construção</span><h3 data-i18n="n2t">Alocação de Carteira</h3><p data-i18n="n2p">Perfil do investidor, otimização de Markowitz e Black-Litterman e relatório automático, em R.</p></article>
-  </div>
 </section>
 
 <!-- ======================= STACK ======================= -->
@@ -400,9 +418,11 @@ en:{
   c4d:'Real-world case · billing', c4t:'Invoice Cancellations', c4p:'Automation of a monthly analysis I used to do by hand at SBT: the pipeline cleans the system extract and classifies the reason for each cancellation. Anonymised version.',
   c4f:'monthly extract → cleaning and consolidation → <em>rules + text classifier</em> → tax impact → Power BI',
   c4n:'manual → automated', c4r:'monthly categorisation that used to be done line by line',
+  c5d:'Investments', c5t:'Portfolio Allocation', c5p:'From the investor profile questionnaire to the client report: Markowitz and Black-Litterman with profile limits, a walk-forward backtest and a Quarto report generated for each client.',
+  c5f:'B3 ETFs + Brazilian Treasury bonds + CDI → suitability → <em>Black-Litterman</em> → backtest → Quarto report',
+  c5n:'13.7% × 12.2%', c5r:'a year in the moderate-profile backtest: Black-Litterman versus Markowitz',
   code:'Code', wip:'in progress',
   n1t:'Expected Credit Loss', n1p:'PD × LGD × EAD on top of the credit model, following Brazil’s CMN Resolution 4.966.',
-  n2t:'Portfolio Allocation', n2p:'Investor profiling, Markowitz and Black-Litterman optimisation and an automated report, in R.',
   st:'stack by <b>layer</b>', sl:'My tools, organised along the path data takes, from the moment it arrives to the moment it becomes a decision.',
   tt:'from finance to <b>data engineering</b>',
   tp1:'I spent more than five years in SBT’s finance department, seeing first-hand where data comes from, where it goes and what it is worth to the business.',
@@ -437,9 +457,11 @@ es:{
   c4d:'Caso real · facturación', c4t:'Cancelaciones de Facturas', c4p:'Automatización de un análisis mensual que hacía a mano en SBT: el pipeline limpia la extracción del sistema y clasifica el motivo de cada cancelación. Versión anonimizada.',
   c4f:'extracción mensual → limpieza y consolidación → <em>reglas + clasificador de texto</em> → impacto fiscal → Power BI',
   c4n:'manual → automático', c4r:'categorización mensual que se hacía línea por línea',
+  c5d:'Inversiones', c5t:'Asignación de Cartera', c5p:'Del cuestionario de perfil al informe del cliente: Markowitz y Black-Litterman con límites por perfil, backtest walk-forward y un informe en Quarto generado para cada cliente.',
+  c5f:'ETFs de B3 + Tesoro Directo + CDI → suitability → <em>Black-Litterman</em> → backtest → informe Quarto',
+  c5n:'13,7% × 12,2%', c5r:'al año en el backtest del perfil moderado: Black-Litterman frente a Markowitz',
   code:'Código', wip:'en construcción',
   n1t:'Pérdida Esperada de Crédito', n1p:'PD × LGD × EAD sobre el modelo de crédito, según la Resolución CMN 4.966 de Brasil.',
-  n2t:'Asignación de Cartera', n2p:'Perfil del inversor, optimización de Markowitz y Black-Litterman e informe automático, en R.',
   st:'stack por <b>capa</b>', sl:'Las herramientas organizadas según el camino que recorre el dato, desde que entra hasta que se convierte en decisión.',
   tt:'de las finanzas a la <b>ingeniería de datos</b>',
   tp1:'Pasé más de cinco años en el área financiera de SBT viendo de cerca de dónde sale el dato, por dónde pasa y cuánto vale para el negocio.',
@@ -461,12 +483,12 @@ const camadas = [
    itens:[['SQL (window functions)','SQL (window functions)','SQL (window functions)'],'pandas',['Modelagem de dados','Data modelling','Modelado de datos'],['Checagens de qualidade','Data quality checks','Controles de calidad']]},
   {nome:['Modelagem','Modelling','Modelado'], sub:['estatística e machine learning','statistics and machine learning','estadística y machine learning'], cor:'var(--gold)', itens:['scikit-learn','XGBoost','LightGBM','SHAP','R']},
   {nome:['MLOps e automação','MLOps and automation','MLOps y automatización'], sub:['para rodar sozinho','so it runs on its own','para que funcione solo'], cor:'var(--gold)', itens:['GitHub Actions','MLflow','Git','FastAPI']},
-  {nome:['Consumo','Consumption','Consumo'], sub:['onde vira decisão','where it becomes a decision','donde se convierte en decisión'], cor:'var(--gold)', itens:['Power BI','Streamlit','Altair','Excel / VBA']}
+  {nome:['Consumo','Consumption','Consumo'], sub:['onde vira decisão','where it becomes a decision','donde se convierte en decisión'], cor:'var(--gold)', itens:['Power BI','Streamlit','Quarto','ggplot2','Excel / VBA']}
 ];
 
 /* ===== TRAJETÓRIA: cada linha é um "commit" (o mais novo em cima). Textos em PT, EN e ES. ===== */
 const commits = [
-  ['f4e21a','2026','feat:',['4 projetos de dados para finanças publicados no GitHub','4 data projects for finance published on GitHub','4 proyectos de datos para finanzas publicados en GitHub']],
+  ['f4e21a','2026','feat:',['5 projetos de dados para finanças publicados no GitHub','5 data projects for finance published on GitHub','5 proyectos de datos para finanzas publicados en GitHub']],
   ['c9b07d','2025','feat:',['início da graduação em Ciência de Dados, FIAP','started a degree in Data Science, FIAP','inicio del grado en Ciencia de Datos, FIAP']],
   ['a81f3e','2025','release:',['Analista de Dados e Faturamento Pleno, SBT','Mid-level Data and Billing Analyst, SBT','Analista de Datos y Facturación Semi Senior, SBT']],
   ['7d2c90','2023','feat:',['implantação do Oracle Cloud Financials no SBT','Oracle Cloud Financials implementation at SBT','implementación de Oracle Cloud Financials en SBT']],
