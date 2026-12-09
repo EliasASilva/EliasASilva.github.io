@@ -155,7 +155,7 @@ h1 b{font-weight:800;display:block}
   <!-- O desenho do pipeline é feito pelo script no fim da página (função desenharPipeline) -->
   <figure class="pipe" aria-label="Diagrama: fontes de dados passam por ingestão, tratamento e modelagem e chegam a modelos, API e painéis">
     <div class="fig"><svg id="pipeline"></svg></div>
-    <figcaption><span data-i18n="cap1"><b>Do dado bruto à decisão:</b> ingestão, limpeza e validação, modelagem e entrega em API e painéis.</span><span data-i18n="cap2">Orquestração: GitHub Actions</span></figcaption>
+    <figcaption><span data-i18n="cap1"><b>Do dado bruto à decisão:</b> ingestão, limpeza e validação, modelagem e entrega em API e painéis.</span><span data-i18n="cap2">Orquestração: Databricks Jobs e GitHub Actions</span></figcaption>
   </figure>
 </div>
 
@@ -172,7 +172,7 @@ h1 b{font-weight:800;display:block}
   <div class="facts reveal">
     <div><strong data-i18n="f1n">6,3 mi</strong><span data-i18n="f1">transações no pipeline de detecção de fraude</span></div>
     <div><strong data-i18n="f2n">11 anos</strong><span data-i18n="f2">de backtest diário do modelo de risco de mercado</span></div>
-    <div><strong>5</strong><span data-i18n="f3">projetos completos, do dado bruto ao painel</span></div>
+    <div><strong>6</strong><span data-i18n="f3">projetos completos, do dado bruto ao painel</span></div>
     <div><strong data-i18n="f4n">5+ anos</strong><span data-i18n="f4">com dados financeiros reais de faturamento</span></div>
   </div>
 </div>
@@ -212,6 +212,19 @@ h1 b{font-weight:800;display:block}
   <p class="lede" data-i18n="pl">Cada projeto tem ingestão, tratamento, modelo e entrega, com código aberto no GitHub. Os dados são públicos ou anonimizados.</p>
 
   <div class="grid">
+    <!-- PROJETO: Credit Portfolio Lakehouse (Databricks) -->
+    <article class="card reveal" style="--c:var(--bronze)">
+      <p class="dom"><i></i><span data-i18n="c6d">Engenharia de dados · crédito</span></p>
+      <h3>Credit Portfolio Lakehouse</h3>
+      <p data-i18n="c6p">Toda a carteira de crédito do país, do dado público do Banco Central até a provisão: lakehouse no Databricks com testes de reconciliação, perda esperada pela CMN 4.966 e um agente de IA que responde em português.</p>
+      <p class="flow" data-i18n="c6f">SCR.data + API do Banco Central → <em>bronze · prata · ouro</em> em PySpark + Lakeflow → ECL em 3 estágios → MLflow → dashboard + Genie</p>
+      <div class="result"><strong data-i18n="c6n">R$ 544,6 bi</strong><span data-i18n="c6r">de perda esperada sobre R$ 7,8 tri de carteira (cobertura de 7,0%)</span></div>
+      <div class="foot">
+        <div class="tags"><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>MLflow</span><span>Genie</span></div>
+        <a class="go" href="https://github.com/EliasASilva/credit-portfolio-lakehouse" target="_blank" rel="noopener"><span data-i18n="code">Código</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </article>
+
     <!-- PROJETO: Credit Scoring. Para editar, troque textos, tags e link. -->
     <article class="card reveal" style="--c:var(--gold)">
       <p class="dom"><i></i><span data-i18n="c1d">Risco de crédito</span></p>
@@ -277,12 +290,6 @@ h1 b{font-weight:800;display:block}
       </div>
     </article>
 
-    <!-- PRÓXIMO: quando terminar, transforme num cartão igual aos de cima -->
-    <article class="card wip reveal">
-      <span class="badge" data-i18n="wip">em construção</span>
-      <h3 data-i18n="n1t">Perda Esperada de Crédito</h3>
-      <p data-i18n="n1p">PD × LGD × EAD sobre o modelo de crédito, no padrão da Resolução CMN 4.966.</p>
-    </article>
   </div>
 
 </section>
@@ -401,7 +408,7 @@ en:{
   role:'<strong>Data engineering and data science for financial markets.</strong> <span>I build data pipelines, models and architectures that take raw data all the way to credit, fraud and risk decisions.</span>',
   cta:'See projects',
   cap1:'<b>From raw data to decision:</b> ingestion, cleaning and validation, modelling and delivery through APIs and dashboards.',
-  cap2:'Orchestration: GitHub Actions',
+  cap2:'Orchestration: Databricks Jobs and GitHub Actions',
   f1n:'6.3m', f1:'transactions in the fraud detection pipeline', f2n:'11 years', f2:'of daily backtesting for the market risk model',
   f3:'complete projects, from raw data to dashboard', f4n:'5+ years', f4:'working with real financial billing data',
   pt:'end-to-end <b>projects</b>',
@@ -422,7 +429,9 @@ en:{
   c5f:'B3 ETFs + Brazilian Treasury bonds + CDI → suitability → <em>Black-Litterman</em> → backtest → Quarto report',
   c5n:'13.7% × 12.2%', c5r:'a year in the moderate-profile backtest: Black-Litterman versus Markowitz',
   code:'Code', wip:'in progress',
-  n1t:'Expected Credit Loss', n1p:'PD × LGD × EAD on top of the credit model, following Brazil’s CMN Resolution 4.966.',
+  c6d:'Data engineering · credit', c6p:'The country’s entire credit portfolio, from the Central Bank’s public data to loan-loss provisioning: a Databricks lakehouse with reconciliation tests, expected credit loss under CMN Resolution 4.966 and an AI agent that answers questions in Portuguese.',
+  c6f:'SCR.data + Central Bank API → <em>bronze · silver · gold</em> in PySpark + Lakeflow → 3-stage ECL → MLflow → dashboard + Genie',
+  c6n:'R$ 544.6 bn', c6r:'of expected credit loss on a R$ 7.8 tn portfolio (7.0% coverage)',
   st:'stack by <b>layer</b>', sl:'My tools, organised along the path data takes, from the moment it arrives to the moment it becomes a decision.',
   tt:'from finance to <b>data engineering</b>',
   tp1:'I spent more than five years in SBT’s finance department, seeing first-hand where data comes from, where it goes and what it is worth to the business.',
@@ -440,7 +449,7 @@ es:{
   role:'<strong>Ingeniería y ciencia de datos para el mercado financiero.</strong> <span>Construyo pipelines, modelos y arquitecturas de datos que llevan el dato bruto hasta la decisión de crédito, fraude y riesgo.</span>',
   cta:'Ver proyectos',
   cap1:'<b>Del dato bruto a la decisión:</b> ingesta, limpieza y validación, modelado y entrega en API y paneles.',
-  cap2:'Orquestación: GitHub Actions',
+  cap2:'Orquestación: Databricks Jobs y GitHub Actions',
   f1n:'6,3 M', f1:'transacciones en el pipeline de detección de fraude', f2n:'11 años', f2:'de backtest diario del modelo de riesgo de mercado',
   f3:'proyectos completos, del dato bruto al panel', f4n:'5+ años', f4:'con datos financieros reales de facturación',
   pt:'proyectos <b>de punta a punta</b>',
@@ -461,7 +470,9 @@ es:{
   c5f:'ETFs de B3 + Tesoro Directo + CDI → suitability → <em>Black-Litterman</em> → backtest → informe Quarto',
   c5n:'13,7% × 12,2%', c5r:'al año en el backtest del perfil moderado: Black-Litterman frente a Markowitz',
   code:'Código', wip:'en construcción',
-  n1t:'Pérdida Esperada de Crédito', n1p:'PD × LGD × EAD sobre el modelo de crédito, según la Resolución CMN 4.966 de Brasil.',
+  c6d:'Ingeniería de datos · crédito', c6p:'Toda la cartera de crédito del país, del dato público del Banco Central hasta la provisión: lakehouse en Databricks con pruebas de conciliación, pérdida esperada según la Resolución CMN 4.966 y un agente de IA que responde en portugués.',
+  c6f:'SCR.data + API del Banco Central → <em>bronce · plata · oro</em> en PySpark + Lakeflow → ECL en 3 etapas → MLflow → dashboard + Genie',
+  c6n:'R$ 544,6 mil M', c6r:'de pérdida esperada sobre R$ 7,8 billones de cartera (cobertura del 7,0%)',
   st:'stack por <b>capa</b>', sl:'Las herramientas organizadas según el camino que recorre el dato, desde que entra hasta que se convierte en decisión.',
   tt:'de las finanzas a la <b>ingeniería de datos</b>',
   tp1:'Pasé más de cinco años en el área financiera de SBT viendo de cerca de dónde sale el dato, por dónde pasa y cuánto vale para el negocio.',
@@ -478,12 +489,12 @@ es:{
 const camadas = [
   {nome:['Ingestão','Ingestion','Ingesta'], sub:['de onde o dado vem','where data comes from','de dónde viene el dato'], cor:'var(--bronze)',
    itens:['Python',['APIs REST (Banco Central)','REST APIs (Central Bank)','APIs REST (Banco Central)'],'yfinance',['Extrações de ERP','ERP extracts','Extracciones de ERP']]},
-  {nome:['Armazenamento','Storage','Almacenamiento'], sub:['onde ele mora','where it lives','dónde vive'], cor:'var(--bronze)', itens:['DuckDB','Parquet','SQL Server','Oracle Cloud']},
+  {nome:['Armazenamento','Storage','Almacenamiento'], sub:['onde ele mora','where it lives','dónde vive'], cor:'var(--bronze)', itens:['Delta Lake','Unity Catalog','DuckDB','Parquet','SQL Server','Oracle Cloud']},
   {nome:['Transformação','Transformation','Transformación'], sub:['limpeza e validação','cleaning and validation','limpieza y validación'], cor:'var(--silver)',
-   itens:[['SQL (window functions)','SQL (window functions)','SQL (window functions)'],'pandas',['Modelagem de dados','Data modelling','Modelado de datos'],['Checagens de qualidade','Data quality checks','Controles de calidad']]},
+   itens:['PySpark',['Lakeflow (pipelines declarativos)','Lakeflow (declarative pipelines)','Lakeflow (pipelines declarativos)'],['SQL (window functions)','SQL (window functions)','SQL (window functions)'],'pandas',['Modelagem de dados','Data modelling','Modelado de datos'],['Checagens de qualidade','Data quality checks','Controles de calidad']]},
   {nome:['Modelagem','Modelling','Modelado'], sub:['estatística e machine learning','statistics and machine learning','estadística y machine learning'], cor:'var(--gold)', itens:['scikit-learn','XGBoost','LightGBM','SHAP','R']},
-  {nome:['MLOps e automação','MLOps and automation','MLOps y automatización'], sub:['para rodar sozinho','so it runs on its own','para que funcione solo'], cor:'var(--gold)', itens:['GitHub Actions','MLflow','Git','FastAPI']},
-  {nome:['Consumo','Consumption','Consumo'], sub:['onde vira decisão','where it becomes a decision','donde se convierte en decisión'], cor:'var(--gold)', itens:['Power BI','Streamlit','Quarto','ggplot2','Excel / VBA']}
+  {nome:['MLOps e automação','MLOps and automation','MLOps y automatización'], sub:['para rodar sozinho','so it runs on its own','para que funcione solo'], cor:'var(--gold)', itens:['Databricks Jobs','Asset Bundles','GitHub Actions','MLflow','Git','FastAPI']},
+  {nome:['Consumo','Consumption','Consumo'], sub:['onde vira decisão','where it becomes a decision','donde se convierte en decisión'], cor:'var(--gold)', itens:['Power BI','Databricks AI/BI + Genie','Streamlit','Quarto','ggplot2','Excel / VBA']}
 ];
 
 /* ===== TRAJETÓRIA: cada linha é um "commit" (o mais novo em cima). Textos em PT, EN e ES. ===== */
